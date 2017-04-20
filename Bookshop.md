@@ -17,7 +17,6 @@ In the project were used technologies such as
 - JSP/JSTL
 - AngularJS
 - Bootstrap
-- Junit test
 
 I intend to do in the future
 - improve  registration/login process with spring security 
