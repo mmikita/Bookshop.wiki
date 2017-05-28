@@ -6,7 +6,9 @@ It is divided into two parts, standard user site and bookstore administrator pan
 The application is WAR type, so it should be run on a server, eg Apache Tomcat. It also need proper database 
 named "ksiegarnia" to w work. Example database file is in folder Ksiegarnia\src\main\resources\ksiegarnia.sql
 
-To get into admin panel, you should type in Web Adress,  "localhost:8080/ksiegarnia/admin" (8080 is defult tomcat port)
+To get into admin panel, you should type in Web Adress,  "localhost:8080/ksiegarnia/admin" 
+name="admin" password="123"
+(8080 is defult tomcat port)
 
 In the project were used technologies such as
 - Spring MVC
