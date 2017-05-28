@@ -1,6 +1,6 @@
 
-BookShop is Java Web Application and it was mainly created in order  to learn Spring and Hibernate.
-The application presents a simplified model of bookshop.
+BookShop is Java Web Application. It was created in order to learn Spring and Hibernate.
+The application presents a simplified website of bookshop.
 It is divided into two parts, standard user site and bookstore administrator panel. 
 
 The application is WAR type, so it should be run on a server, eg Apache Tomcat. It also need proper database 
